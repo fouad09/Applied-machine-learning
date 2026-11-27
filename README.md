@@ -58,7 +58,7 @@ pip install -r requirements.txt
 # To use JupyterLab instead: pip install jupyterlab && jupyter lab modeling.ipynb
 ```
 
-Run all cells from top to bottom. The notebook reads `california_housing.csv` from its own folder, uses a fixed random seed (`42`) for reproducible results, and writes the figures to `outputs/`.
+Use a fresh environment built from `requirements.txt` (the pinned versions matter: other matplotlib/seaborn versions can fail in the plotting cells, e.g. `ValueError: Invalid RGBA argument: None`). Select that environment's kernel, choose **Restart Kernel and Run All** (or run all cells from top to bottom), and confirm every cell executes without errors. The notebook reads `california_housing.csv` from its own folder (the notebook's folder must be the working directory, which is the default in VS Code and Jupyter), uses a fixed random seed (`42`) for reproducible results, and writes the figures to `outputs/`.
 
 ## References
 
